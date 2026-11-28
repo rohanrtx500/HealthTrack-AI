@@ -1,0 +1,88 @@
+symptoms,condition,severity_category
+"fever, cough, sore throat, runny nose, fatigue, sneezing",Common Cold,Mild
+"sneezing, runny nose, sore throat, mild cough, congestion, nasal discharge",Common Cold,Mild
+"mild fever, nasal congestion, runny nose, scratchy throat, watery eyes",Common Cold,Mild
+"cough, congestion, sneezing, watery eyes, fatigue, low energy",Common Cold,Mild
+"runny nose, sore throat, sneezing, headache, clogged nose",Common Cold,Mild
+"stuffy nose, clear nasal drainage, mild throat tickle, sneezing",Common Cold,Mild
+"high fever, chills, body aches, severe fatigue, headache, dry cough",Influenza (Flu),Moderate
+"fever, shivering, joint pain, muscle weakness, dry cough, exhaustion",Influenza (Flu),Moderate
+"sudden fever, muscle aches, sore throat, extreme fatigue, headache, chills",Influenza (Flu),Moderate
+"high fever, body aches, exhaustion, headache, chills, dry cough, weakness",Influenza (Flu),Moderate
+"chills, high fever, fatigue, weakness, persistent cough, sweating",Influenza (Flu),Moderate
+"shivering, extreme lethargy, generalized muscle soreness, fever spikes",Influenza (Flu),Moderate
+"throbbing headache, nausea, sensitivity to light, sensitivity to sound, aura",Migraine,Moderate
+"unilateral head pain, visual disturbances, light sensitivity, dizziness, nausea",Migraine,Moderate
+"pulsating headache, vomiting, sound sensitivity, blurry vision, fatigue, visual aura",Migraine,Moderate
+"severe one-sided headache, aura, nausea, neck stiffness, photophobia",Migraine,Moderate
+"flashing lights in vision, intense temple pain, nausea, noise intolerance",Migraine,Moderate
+"sneezing, itchy watery eyes, clear runny nose, sinus pressure, itchy throat",Seasonal Allergies (Allergic Rhinitis),Mild
+"watery eyes, nasal congestion, repetitive sneezing, itchy palate, red eyes",Seasonal Allergies (Allergic Rhinitis),Mild
+"itchy eyes, pollen sensitivity, sneezing, clear nasal discharge, sinus itch",Seasonal Allergies (Allergic Rhinitis),Mild
+"seasonal sneezing, itchy nose, itchy throat, watery red eyes, hay fever",Seasonal Allergies (Allergic Rhinitis),Mild
+"constant sneezing, itchy roof of mouth, teary eyes, seasonal congestion",Seasonal Allergies (Allergic Rhinitis),Mild
+"nausea, vomiting, watery diarrhea, abdominal cramps, low fever",Viral Gastroenteritis,Moderate
+"stomach cramps, diarrhea, nausea, dehydration, loss of appetite, intestinal upset",Viral Gastroenteritis,Moderate
+"frequent vomiting, watery stools, abdominal pain, nausea, mild fever, stomach rumbling",Viral Gastroenteritis,Moderate
+"diarrhea, stomach ache, nausea, fatigue, dry mouth, loose stools",Viral Gastroenteritis,Moderate
+"hyperactive bowels, cramping abdominal pain, diarrhea, dehydration risk",Viral Gastroenteritis,Moderate
+"dull aching head pain, tight band around forehead, neck tension, mild fatigue",Tension Headache,Mild
+"pressure across forehead, scalp tenderness, neck stiffness, mild headache, stress",Tension Headache,Mild
+"forehead tension, stress headache, mild neck pain, tight shoulder muscles",Tension Headache,Mild
+"bilateral head pressure, tight neck, aching temples after screen use",Tension Headache,Mild
+"persistent productive cough, chest tightness, shortness of breath, yellow mucus, fatigue",Acute Bronchitis,Moderate
+"deep chest cough, phlegm production, wheezing, mild chest soreness, low fever",Acute Bronchitis,Moderate
+"coughing up mucus, chest rattling, fatigue, shortness of breath, sore ribs, bronchial cough",Acute Bronchitis,Moderate
+"green or yellow phlegm, burning chest when coughing, breathlessness, fatigue",Acute Bronchitis,Moderate
+"severe sore throat, painful swallowing, swollen red tonsils, high fever, swollen neck lymph nodes",Strep Throat,Moderate
+"difficulty swallowing, fever, white patches on tonsils, throat soreness, headache",Strep Throat,Moderate
+"painful throat, chills, swollen tonsils, painful swallowing, fever, tender cervical glands",Strep Throat,Moderate
+"scratchy intense throat pain, swallowing agony, high fever, tonsillar exudate",Strep Throat,Moderate
+"wheezing, shortness of breath, chest tightness, nighttime coughing, rapid breathing",Asthma (Mild Exacerbation),Moderate
+"difficulty breathing, chest tightness, wheezing sound, shortness of breath upon exertion",Asthma (Mild Exacerbation),Moderate
+"exercise-induced wheezing, shortness of breath, tight chest, persistent dry cough",Asthma (Mild Exacerbation),Moderate
+"air hunger, whistling lung sound, chest constricting, coughing at night",Asthma (Mild Exacerbation),Moderate
+"burning sensation in chest, acid regurgitation, sour taste in mouth, heartburn after eating, burping",Acid Reflux (GERD),Mild
+"heartburn, chest discomfort, acidic taste, bloating, worsening when lying down",Acid Reflux (GERD),Mild
+"epigastric burning, acid reflux, throat irritation, regurgitation, chest burn, indigestion",Acid Reflux (GERD),Mild
+"substernal burning, post-meal heartburn, acidic fluid in throat, dry morning cough",Acid Reflux (GERD),Mild
+"facial pressure, nasal congestion, thick discolored mucus, facial pain around eyes, forehead headache",Acute Sinusitis,Mild
+"sinus headache, tenderness around cheeks, blocked nasal passages, postnasal drip, reduced sense of smell",Acute Sinusitis,Mild
+"clogged sinuses, yellow nasal discharge, facial tenderness, throbbing forehead pain, maxillary pain",Acute Sinusitis,Mild
+"pain behind cheekbones, dental ache, heavy sinus pressure, nasal blockage",Acute Sinusitis,Mild
+"extreme thirst, dry mouth, dark urine, lightheadedness, dizziness upon standing, fatigue",Dehydration,Mild
+"dry lips, infrequent urination, headache, dry skin, fatigue, dizziness, sunken eyes",Dehydration,Mild
+"dizziness, dark yellow urine, severe thirst, lethargy, dry mouth, muscle cramps",Dehydration,Mild
+"low urine output, cracked lips, orthostatic lightheadedness, weakness, dry tongue",Dehydration,Mild
+"red itchy skin rash, localized swelling, skin burning, small blisters, dry flaky skin",Contact Dermatitis,Mild
+"itchy skin patches, redness after contact, skin irritation, localized burning, contact rash",Contact Dermatitis,Mild
+"skin rash, intense itching, swelling, blistering, peeling skin, topical erythema",Contact Dermatitis,Mild
+"sudden nausea, forceful vomiting, acute diarrhea, stomach cramps, mild fever within hours of eating",Food Poisoning,Moderate
+"cramping abdominal pain, rapid onset vomiting, watery diarrhea, weakness after meal",Food Poisoning,Moderate
+"acute vomiting, abdominal spasms, diarrhea, mild fever, chills after contaminated food",Food Poisoning,Moderate
+"loss of taste, loss of smell, dry cough, fatigue, shortness of breath, low-grade fever",Viral Respiratory Infection (COVID-like),Moderate
+"fever, anosmia, ageusia, persistent dry cough, general fatigue, mild hypoxemia",Viral Respiratory Infection (COVID-like),Moderate
+"loss of smell, mild body aches, dry cough, throat irritation, fatigue, loss of appetite",Viral Respiratory Infection (COVID-like),Moderate
+"sharp lower back pain, muscle spasm in back, stiffness when bending, localized tenderness",Acute Lower Back Strain,Mild
+"lower back stiffness, difficulty standing straight, lumbar ache, pain after lifting",Acute Lower Back Strain,Mild
+"muscle tightness in lower back, sharp twinge upon movement, aching lumbar region, posture pain",Acute Lower Back Strain,Mild
+"redness in eye, gritty feeling in eye, eye discharge, crusty eyelids in morning, itchy eye",Conjunctivitis (Pink Eye),Mild
+"pink sclera, tearing, yellow eye pus, burning sensation in eye, eyelid swelling",Conjunctivitis (Pink Eye),Mild
+"sticky eye drainage, bloodshot eye, foreign body sensation, itching eye",Conjunctivitis (Pink Eye),Mild
+"burning sensation during urination, frequent urination, pelvic pressure, cloudy urine, strong urine odor",Urinary Tract Infection (UTI),Moderate
+"dysuria, urinary urgency, painful urination, low abdominal discomfort, urine discoloration",Urinary Tract Infection (UTI),Moderate
+"constant urge to pee, burning pee, lower pelvis pain, foul-smelling urine",Urinary Tract Infection (UTI),Moderate
+"spinning sensation, loss of balance, dizziness when turning head, nausea, unsteady walking",Benign Paroxysmal Positional Vertigo (BPPV),Mild
+"room spinning, equilibrium loss, motion sickness, postural dizziness, tilting feeling",Benign Paroxysmal Positional Vertigo (BPPV),Mild
+"rotational vertigo, nausea on head movement, disequilibrium, balance instability",Benign Paroxysmal Positional Vertigo (BPPV),Mild
+"joint swelling, morning stiffness, knee pain, limited range of motion, joint creaking",Osteoarthritis / Joint Inflammation,Mild
+"stiff finger joints, aching knees after walking, swelling around joint, joint tenderness",Osteoarthritis / Joint Inflammation,Mild
+"chronic joint soreness, decreased flexibility, crunching joint sensation, hip ache",Osteoarthritis / Joint Inflammation,Mild
+"dry itchy skin patches, red eczema plaques, skin cracking, intense night itching, flaky skin",Atopic Dermatitis (Eczema),Mild
+"scaly skin flare-up, pruritus, inflamed skin folds, rough dry skin texture",Atopic Dermatitis (Eczema),Mild
+"ear pain, muffled hearing, feeling of fullness in ear, fluid drainage from ear, mild ear fever",Otitis Media (Ear Infection),Mild
+"sharp earache, decreased hearing, throbbing ear canal, pressure in middle ear",Otitis Media (Ear Infection),Mild
+"ear throbbing, plugged ear sensation, irritable ear discomfort, tenderness behind ear",Otitis Media (Ear Infection),Mild
+"high fever, productive cough with rust-colored sputum, sharp chest pain when breathing, shortness of breath",Pneumonia (Mock),Moderate
+"fever, rapid breathing, lung crackles, deep chest pain, heavy coughing, night sweats",Pneumonia (Mock),Moderate
+"chills, persistent fever, breathlessness, pleuritic chest pain, colored phlegm",Pneumonia (Mock),Moderate
