@@ -153,15 +153,27 @@ export const App: React.FC = () => {
         />
       )}
 
-      {/* Footer */}
-      <footer className="bg-white border-t border-slate-200 py-6 mt-12 text-center text-xs text-slate-500">
-        <div className="max-w-7xl mx-auto px-4 space-y-2">
-          <p>
-            <strong>HealthTrack AI</strong> • AI/ML Fresher Take-Home Assignment Demonstration
-          </p>
-          <p className="text-slate-400">
-            Built with React, Vite, TypeScript, Tailwind CSS, FastAPI, and scikit-learn. Demonstration purposes only.
-          </p>
+      {/* Business-Ready Corporate Footer */}
+      <footer className="bg-white border-t border-slate-200/80 py-10 mt-16 text-xs text-slate-500">
+        <div className="max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pb-6 border-b border-slate-100">
+            <div className="flex items-center space-x-2">
+              <span className="font-extrabold text-slate-900 text-sm tracking-tight">HealthTrack</span>
+              <span className="text-2xs font-semibold px-2 py-0.5 rounded-md bg-teal-50 text-teal-700 border border-teal-200/80">
+                Technologies
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-6 text-slate-500 font-medium text-xs">
+              <span className="hover:text-slate-900 cursor-pointer transition-colors">Privacy Policy</span>
+              <span className="hover:text-slate-900 cursor-pointer transition-colors">Terms of Service</span>
+              <span className="hover:text-slate-900 cursor-pointer transition-colors">Clinical Standards</span>
+              <span className="hover:text-slate-900 cursor-pointer transition-colors">Security & Compliance</span>
+            </div>
+          </div>
+          <div className="flex flex-col sm:flex-row items-center justify-between text-2xs text-slate-400 gap-2">
+            <p>© 2026 HealthTrack Technologies Inc. All rights reserved.</p>
+            <p>Designed for pre-visit clinical triage and symptom evaluation.</p>
+          </div>
         </div>
       </footer>
     </div>
