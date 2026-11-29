@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from 'react';
 import { Header } from './components/Header';
-import { DisclaimerBanner } from './components/DisclaimerBanner';
 import { SymptomSelector } from './components/SymptomSelector';
 import { ResultsCard } from './components/ResultsCard';
 import { SaveResultsModal } from './components/SaveResultsModal';
@@ -88,21 +87,17 @@ export const App: React.FC = () => {
       <Header isModelReady={isModelReady} />
 
       <main className="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 md:py-12">
-        {/* Medical disclaimer banner */}
-        <DisclaimerBanner />
-
         {/* Hero section */}
         <div className="mb-8 text-center max-w-2xl mx-auto">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold mb-3">
             <HeartHandshake className="h-3.5 w-3.5 text-teal-600" />
-            <span>Health-Tech ML Prototype</span>
+            <span>AI Symptom Triage</span>
           </div>
           <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
             Intelligent Symptom Analysis
           </h1>
           <p className="mt-2 text-sm md:text-base text-slate-600">
-            Enter your symptoms below to generate machine-learning condition suggestions based on our mock clinical
-            knowledge dataset.
+            Enter your symptoms below to receive potential health condition suggestions before visiting your healthcare provider.
           </p>
         </div>
 

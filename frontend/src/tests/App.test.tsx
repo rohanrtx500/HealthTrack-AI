@@ -33,13 +33,11 @@ describe('App Component End-to-End Integration Tests', () => {
     ]);
   });
 
-  it('renders header, medical disclaimer banner, and initial input form', async () => {
+  it('renders header, hero section, and initial input form', async () => {
     render(<App />);
 
     expect(screen.getAllByText(/HealthTrack/i)[0]).toBeInTheDocument();
-    expect(
-      screen.getByText(/Important Medical Disclaimer — Demonstration Use Only/i)
-    ).toBeInTheDocument();
+    expect(screen.getByText(/Intelligent Symptom Analysis/i)).toBeInTheDocument();
     expect(
       screen.getByRole('button', { name: /predict potential health conditions/i })
     ).toBeInTheDocument();
