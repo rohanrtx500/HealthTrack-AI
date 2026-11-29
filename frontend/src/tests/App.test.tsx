@@ -109,7 +109,8 @@ describe('App Component End-to-End Integration Tests', () => {
     const saveBtn = await screen.findByRole('button', { name: /save \/ export results/i });
     fireEvent.click(saveBtn);
 
-    expect(screen.getByText('Export Prediction Analysis')).toBeInTheDocument();
+    expect(screen.getByText('Export Patient Triage Report')).toBeInTheDocument();
+    expect(screen.getByText('Print / PDF')).toBeInTheDocument();
     expect(screen.getByText('Download JSON')).toBeInTheDocument();
     expect(screen.getByText('Download CSV')).toBeInTheDocument();
   });
